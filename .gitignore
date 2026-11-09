@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+generate_docx.py
+generate_pdf.py
+lab6_report_print.html
+screenshot_*.png
+chart_*.png
+customer_support_tickets 2.csv
