@@ -731,7 +731,8 @@ def render_insights():
     - **Visualizations:** Plotly Express & Graph Objects (Interactive GPU-accelerated charts)
     - **Layout Components Utilized:** `st.sidebar`, `st.columns`, `st.container`, `st.expander`, `st.tabs`
     - **Deployment Platform:** Streamlit Community Cloud (Connected via GitHub Repository)
-    - **Public Deployment URL:** [https://share.streamlit.io/jibin/customer-support-analytics](https://share.streamlit.io/jibin/customer-support-analytics)
+    - **Public Deployment URL:** [https://jibin1010-customer-support-analytics.streamlit.app](https://jibin1010-customer-support-analytics.streamlit.app)
+    - **GitHub Repository:** [https://github.com/Jibin1010/customer-support-analytics](https://github.com/Jibin1010/customer-support-analytics)
     """)
 
 
