@@ -617,7 +617,10 @@ def render_deepdive():
         st.markdown("#### Cross-Tabulation: Ticket Type vs Ticket Priority")
         if not df.empty:
             crosstab_df = pd.crosstab(df['Ticket Type'], df['Ticket Priority'])
-            st.dataframe(crosstab_df.style.background_gradient(cmap='Blues'), use_container_width=True)
+            try:
+                st.dataframe(crosstab_df.style.background_gradient(cmap='Blues'), use_container_width=True)
+            except Exception:
+                st.dataframe(crosstab_df, use_container_width=True)
             
             fig_heat = px.imshow(
                 crosstab_df,
